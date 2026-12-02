@@ -101,7 +101,7 @@ body.light-mode {
   flex-wrap: wrap;
 }
 .akmlogo span {
-    color: #ffffff !important;
+    color: #f6f6f6 !important;
 }
 body.dark-mode .akmlogo span {
     color: #18191A !important;
